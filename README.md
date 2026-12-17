@@ -1,6 +1,6 @@
 # Alarm thresholds that hold on unused training clips fail on released test clips in some machine sections: false alarms in anomalous sound detection
 
-<!-- DOI badge goes here after the Zenodo release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25337189.svg)](https://doi.org/10.5281/zenodo.25337189)
 
 Code, analysis plans, per-draw results and result tables. Author: Jobin Varghese (Villa College).
 

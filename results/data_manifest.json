@@ -1,0 +1,152 @@
+{
+ "fan": {
+  "zip": "fan.zip",
+  "md5": "a1a9b488934a82426bacc933d87aacde",
+  "clips": 3600,
+  "role": "primary",
+  "sha256_int16": "82b9dc3e9353472313a87f1b9e243b9f7f0aab9c4effd03bc1d0c4df7ed1b055",
+  "source_train_conditions": {
+   "00|m-n_W": 514,
+   "00|m-n_X": 476,
+   "01|f-n_A": 508,
+   "01|f-n_B": 482,
+   "02|n-lv_L1": 515,
+   "02|n-lv_L2": 475
+  }
+ },
+ "gearbox": {
+  "zip": "gearbox.zip",
+  "md5": "c165dfef8c404256bd719c6fe1f7036f",
+  "clips": 3600,
+  "role": "primary",
+  "sha256_int16": "3cb18be4849f92aefdca1d3f5d598c5701d2c5d73b0794eea407e1bffe880957",
+  "source_train_conditions": {
+   "00|volt_1.0": 198,
+   "00|volt_1.5": 198,
+   "00|volt_2.0": 198,
+   "00|volt_2.5": 198,
+   "00|volt_3.0": 198,
+   "01|wt_0": 198,
+   "01|wt_100": 198,
+   "01|wt_150": 198,
+   "01|wt_200": 198,
+   "01|wt_50": 198,
+   "02|id_05": 330,
+   "02|id_08": 330,
+   "02|id_13": 330
+  }
+ },
+ "bearing": {
+  "zip": "bearing.zip",
+  "md5": "6381a00f9efc0ced779c8ad847e4ff59",
+  "clips": 3599,
+  "role": "primary",
+  "sha256_int16": "b02829d5bbc6901478a82d4cbcc6a1678ce5ca067bbde042d841cece5dc0a4bf",
+  "source_train_conditions": {
+   "00|vel_10": 198,
+   "00|vel_14": 198,
+   "00|vel_18": 198,
+   "00|vel_22": 198,
+   "00|vel_6": 198,
+   "01|vel_12_loc_A": 124,
+   "01|vel_12_loc_B": 124,
+   "01|vel_12_loc_C": 124,
+   "01|vel_12_loc_D": 123,
+   "01|vel_4_loc_A": 124,
+   "01|vel_4_loc_B": 124,
+   "01|vel_4_loc_C": 124,
+   "01|vel_4_loc_D": 123,
+   "02|vel_14_f-n_A": 237,
+   "02|vel_14_f-n_B": 258,
+   "02|vel_6_f-n_A": 240,
+   "02|vel_6_f-n_B": 255
+  }
+ },
+ "slider": {
+  "zip": "slider.zip",
+  "md5": "8c3a5466cf53e54872fd94998a67bfac",
+  "clips": 3600,
+  "role": "primary",
+  "sha256_int16": "95d028a2150bc16c4348b468aec18e252db874ffe005cd667181c80e44da9d38",
+  "source_train_conditions": {
+   "00|vel_1100": 198,
+   "00|vel_300": 198,
+   "00|vel_500": 198,
+   "00|vel_700": 198,
+   "00|vel_900": 198,
+   "01|ac_0.03": 198,
+   "01|ac_0.05": 198,
+   "01|ac_0.07": 198,
+   "01|ac_0.09": 198,
+   "01|ac_0.11": 198,
+   "02|f-n_A": 522,
+   "02|f-n_B": 468
+  }
+ },
+ "valve": {
+  "zip": "valve.zip",
+  "md5": "1da37b2e82942dfba720984541e2ef60",
+  "clips": 3600,
+  "role": "primary",
+  "sha256_int16": "f229a1d15c53858a396d8f2ecd80631c08171cb8a34fa67eff29dbceec9e65da",
+  "source_train_conditions": {
+   "00|pat_00": 495,
+   "00|pat_01": 495,
+   "01|pat_04_panel_bs-c": 248,
+   "01|pat_04_panel_open": 247,
+   "01|pat_05_panel_bs-c": 248,
+   "01|pat_05_panel_open": 247,
+   "02|v1pat_04": 330,
+   "02|v1pat_05": 330,
+   "02|v2pat_05": 330
+  }
+ },
+ "ToyCar": {
+  "zip": "dev_ToyCar.zip",
+  "md5": "1ccca43751353e516ee7d6d55457c705",
+  "clips": 3600,
+  "role": "replication",
+  "sha256_int16": "a8280f9323650b4a85d05165971b8856f5219c2245d3321cce813cd16ffaa4be",
+  "source_train_conditions": {
+   "00|car_A1_spd_28V_mic_1_noise_1": 124,
+   "00|car_A1_spd_34V_mic_1_noise_1": 124,
+   "00|car_A2_spd_28V_mic_1_noise_1": 124,
+   "00|car_A2_spd_34V_mic_1_noise_1": 124,
+   "00|car_E1_spd_28V_mic_1_noise_1": 122,
+   "00|car_E2_spd_28V_mic_1_noise_1": 124,
+   "00|car_E2_spd_34V_mic_1_noise_1": 248,
+   "01|car_A1_spd_28V_mic_1_noise_1": 248,
+   "01|car_A1_spd_40V_mic_1_noise_1": 248,
+   "01|car_A2_spd_28V_mic_1_noise_1": 247,
+   "01|car_A2_spd_40V_mic_1_noise_1": 247,
+   "02|car_A1_spd_34V_mic_1_noise_1": 247,
+   "02|car_A1_spd_40V_mic_1_noise_1": 248,
+   "02|car_A2_spd_34V_mic_1_noise_1": 248,
+   "02|car_A2_spd_40V_mic_1_noise_1": 247
+  }
+ },
+ "ToyTrain": {
+  "zip": "dev_ToyTrain.zip",
+  "md5": "17e5b8cae15ccb630a5c533551bc93b5",
+  "clips": 3600,
+  "role": "replication",
+  "sha256_int16": "b378c7e350d8f4bc43a0918269fd8156427dcbfb712f0d2ff5036b7452ea895a",
+  "source_train_conditions": {
+   "00|car_A1_spd_6_mic_1_noise_1": 124,
+   "00|car_A1_spd_8_mic_1_noise_1": 124,
+   "00|car_A2_spd_6_mic_1_noise_1": 124,
+   "00|car_A2_spd_8_mic_1_noise_1": 124,
+   "00|car_E1_spd_6_mic_1_noise_1": 124,
+   "00|car_E2_spd_6_mic_1_noise_1": 124,
+   "00|car_E2_spd_8_mic_1_noise_1": 246,
+   "01|car_A1_spd_10_mic_1_noise_1": 247,
+   "01|car_A1_spd_6_mic_1_noise_1": 247,
+   "01|car_A2_spd_10_mic_1_noise_1": 248,
+   "01|car_A2_spd_6_mic_1_noise_1": 248,
+   "02|car_A1_spd_10_mic_1_noise_1": 242,
+   "02|car_A1_spd_8_mic_1_noise_1": 252,
+   "02|car_A2_spd_10_mic_1_noise_1": 243,
+   "02|car_A2_spd_8_mic_1_noise_1": 253
+  }
+ }
+}

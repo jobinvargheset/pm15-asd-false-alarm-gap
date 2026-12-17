@@ -1,0 +1,18 @@
+{
+  "id": "jobinvarghese1/pm15-clips-to-reliable-alarm-s2",
+  "title": "PM15 clips to reliable alarm s2",
+  "code_file": "pm15_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "jobinvarghese1/pm15-clips-to-reliable-alarm"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}

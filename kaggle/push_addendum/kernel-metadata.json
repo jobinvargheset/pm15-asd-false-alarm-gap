@@ -1,0 +1,18 @@
+{
+ "id": "jobinvarghese1/pm15-addendum-gap-cause",
+ "title": "PM15 addendum gap cause",
+ "code_file": "pm15_addendum.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "keywords": [],
+ "dataset_sources": [],
+ "kernel_sources": [
+  "jobinvarghese1/pm15-clips-to-reliable-alarm-s3"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

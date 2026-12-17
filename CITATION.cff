@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Alarm thresholds that hold on unused training clips fail on released test clips in some machine sections: false alarms in anomalous sound detection"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/pm15-asd-false-alarm-gap"
+keywords:
+  - "anomalous sound detection"
+  - "machine condition monitoring"
+  - "false-alarm rate"
+  - "decision threshold"
+  - "conformal prediction"
+  - "MIMII DG"
+  - "few-shot"

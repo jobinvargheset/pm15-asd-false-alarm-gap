@@ -1,0 +1,494 @@
+[{"stream_name":"stderr","time":8.866369685,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.866469005999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.866479897,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.866484346,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.659372906,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.659426798,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.659435931,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.659441526,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.032901552,"data":"Writing /kaggle/working/code/pm15.py\n"}
+,{"stream_name":"stdout","time":11.051293856,"data":"Writing /kaggle/working/code/pm15b.py\n"}
+,{"stream_name":"stdout","time":11.870110329,"data":"['/kaggle/input/notebooks/jobinvarghese1/pm15-clips-to-reliable-alarm-s3/results/cache/fan_logmel.npy']\n"}
+,{"stream_name":"stdout","time":11.870153823999999,"data":"['curves_mean.csv', 'curves_split.csv', 'h1.csv', 'h2.csv', 'requirements.csv', 's1_share_of_sections.csv', 's2_iid_simulated_n_alarm.csv', 's2_iid_theory.csv', 's3_one_condition.csv', 's4_target_clips.csv', 'sensitivity.csv'] 4 CPUs\n"}
+,{"stream_name":"stdout","time":13.606587256,"data":"[[-1.     0.999  0.059  1.   ]\n"}
+,{"stream_name":"stdout","time":13.606629631,"data":" [ 0.999 -1.     0.039  0.999]\n"}
+,{"stream_name":"stdout","time":13.606636546,"data":" [ 0.059  0.039 -1.     0.059]\n"}
+,{"stream_name":"stdout","time":13.606641707,"data":" [ 1.     0.999  0.059 -1.   ]]\n"}
+,{"stream_name":"stdout","time":13.606646291,"data":"self-test ok\n"}
+,{"stream_name":"stdout","time":13.809866838,"data":"[[-1.     0.999  0.059  1.   ]\n"}
+,{"stream_name":"stdout","time":13.809900443,"data":" [ 0.999 -1.     0.039  0.999]\n"}
+,{"stream_name":"stdout","time":13.809905343,"data":" [ 0.059  0.039 -1.     0.059]\n"}
+,{"stream_name":"stdout","time":13.809909954,"data":" [ 1.     0.999  0.059 -1.   ]]\n"}
+,{"stream_name":"stdout","time":13.809914201,"data":"self-test ok\n"}
+,{"stream_name":"stdout","time":60.001578557,"data":"[  0.8 min] fan 00 done\n"}
+,{"stream_name":"stdout","time":102.929515315,"data":"[  1.5 min] fan 01 done\n"}
+,{"stream_name":"stdout","time":145.300627374,"data":"[  2.2 min] fan 02 done\n"}
+,{"stream_name":"stdout","time":188.527483158,"data":"[  2.9 min] gearbox 00 done\n"}
+,{"stream_name":"stdout","time":230.648510405,"data":"[  3.6 min] gearbox 01 done\n"}
+,{"stream_name":"stdout","time":273.073057267,"data":"[  4.3 min] gearbox 02 done\n"}
+,{"stream_name":"stdout","time":317.744124736,"data":"[  5.1 min] bearing 00 done\n"}
+,{"stream_name":"stdout","time":360.84337003,"data":"[  5.8 min] bearing 01 done\n"}
+,{"stream_name":"stdout","time":402.161119516,"data":"[  6.5 min] bearing 02 done\n"}
+,{"stream_name":"stdout","time":448.226192798,"data":"[  7.2 min] slider 00 done\n"}
+,{"stream_name":"stdout","time":494.333227945,"data":"[  8.0 min] slider 01 done\n"}
+,{"stream_name":"stdout","time":537.897700157,"data":"[  8.7 min] slider 02 done\n"}
+,{"stream_name":"stdout","time":581.914573273,"data":"[  9.5 min] valve 00 done\n"}
+,{"stream_name":"stdout","time":621.17799296,"data":"[ 10.1 min] valve 01 done\n"}
+,{"stream_name":"stdout","time":660.430284724,"data":"[ 10.8 min] valve 02 done\n"}
+,{"stream_name":"stdout","time":703.384857266,"data":"[ 11.5 min] ToyCar 00 done\n"}
+,{"stream_name":"stdout","time":745.78138269,"data":"[ 12.2 min] ToyCar 01 done\n"}
+,{"stream_name":"stdout","time":788.453851968,"data":"[ 12.9 min] ToyCar 02 done\n"}
+,{"stream_name":"stdout","time":833.325000378,"data":"[ 13.6 min] ToyTrain 00 done\n"}
+,{"stream_name":"stdout","time":878.110336379,"data":"[ 14.4 min] ToyTrain 01 done\n"}
+,{"stream_name":"stdout","time":923.898786074,"data":"[ 15.2 min] ToyTrain 02 done\n"}
+,{"stream_name":"stdout","time":923.900152304,"data":"[ 15.2 min] ALL DONE\n"}
+,{"stream_name":"stdout","time":924.612747505,"data":"\n"}
+,{"stream_name":"stdout","time":924.612791362,"data":"== check\n"}
+,{"stream_name":"stdout","time":924.612797891,"data":"           role       dom  sec    det  max_diff\n"}
+,{"stream_name":"stdout","time":924.61280306,"data":"0       primary       fan    0   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.612810281,"data":"1       primary       fan    0  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.612820337,"data":"2       primary       fan    0   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.612824005,"data":"3       primary       fan    1   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.612827351,"data":"4       primary       fan    1  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.61283067,"data":"5       primary       fan    1   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.612833909,"data":"6       primary       fan    2   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.612838684,"data":"7       primary       fan    2  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.612860744,"data":"8       primary       fan    2   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.612866581,"data":"9       primary   gearbox    0   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.612872657,"data":"10      primary   gearbox    0  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.61287857,"data":"11      primary   gearbox    0   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.612884322,"data":"12      primary   gearbox    1   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.61288924,"data":"13      primary   gearbox    1  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.612894182,"data":"14      primary   gearbox    1   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.612899138,"data":"15      primary   gearbox    2   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.612903888,"data":"16      primary   gearbox    2  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.612908869,"data":"17      primary   gearbox    2   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.612913681,"data":"18      primary   bearing    0   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.612918611,"data":"19      primary   bearing    0  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.612923442,"data":"20      primary   bearing    0   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.612928228,"data":"21      primary   bearing    1   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.612939271,"data":"22      primary   bearing    1  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.612942895,"data":"23      primary   bearing    1   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.612947016,"data":"24      primary   bearing    2   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.612967865,"data":"25      primary   bearing    2  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.612989348,"data":"26      primary   bearing    2   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613029504,"data":"27      primary    slider    0   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613034338,"data":"28      primary    slider    0  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613050707,"data":"29      primary    slider    0   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.61305543,"data":"30      primary    slider    1   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613060467,"data":"31      primary    slider    1  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613065198,"data":"32      primary    slider    1   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.61307633,"data":"33      primary    slider    2   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613080906,"data":"34      primary    slider    2  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613084434,"data":"35      primary    slider    2   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613088069,"data":"36      primary     valve    0   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613092395,"data":"37      primary     valve    0  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613096508,"data":"38      primary     valve    0   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613100787,"data":"39      primary     valve    1   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613110684,"data":"40      primary     valve    1  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613117124,"data":"41      primary     valve    1   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613121291,"data":"42      primary     valve    2   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613125407,"data":"43      primary     valve    2  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613129547,"data":"44      primary     valve    2   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613133538,"data":"45  replication    ToyCar    0   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613137761,"data":"46  replication    ToyCar    0  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613142236,"data":"47  replication    ToyCar    0   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613146586,"data":"48  replication    ToyCar    1   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613151021,"data":"49  replication    ToyCar    1  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613155173,"data":"50  replication    ToyCar    1   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613159896,"data":"51  replication    ToyCar    2   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613164844,"data":"52  replication    ToyCar    2  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613169713,"data":"53  replication    ToyCar    2   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613174029,"data":"54  replication  ToyTrain    0   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613178358,"data":"55  replication  ToyTrain    0  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613182758,"data":"56  replication  ToyTrain    0   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613187581,"data":"57  replication  ToyTrain    1   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613192469,"data":"58  replication  ToyTrain    1  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613197851,"data":"59  replication  ToyTrain    1   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.613210787,"data":"60  replication  ToyTrain    2   stat       0.0\n"}
+,{"stream_name":"stdout","time":924.613214832,"data":"61  replication  ToyTrain    2  panns       0.0\n"}
+,{"stream_name":"stdout","time":924.613219258,"data":"62  replication  ToyTrain    2   clap       0.0\n"}
+,{"stream_name":"stdout","time":924.61322369,"data":"\n"}
+,{"stream_name":"stdout","time":924.613228045,"data":"== a1\n"}
+,{"stream_name":"stdout","time":924.613232534,"data":"           role       dom  sec    det  fwd_test  fwd_pool  fwd_gap  rev_train  rev_left  rev_gap\n"}
+,{"stream_name":"stdout","time":924.613237564,"data":"0       primary       fan    0   stat     0.615     0.092    0.523      0.437     0.088    0.349\n"}
+,{"stream_name":"stdout","time":924.613242898,"data":"1       primary       fan    0  panns     0.203     0.107    0.096      0.252     0.088    0.164\n"}
+,{"stream_name":"stdout","time":924.613248087,"data":"2       primary       fan    0   clap     0.250     0.091    0.159      0.248     0.104    0.144\n"}
+,{"stream_name":"stdout","time":924.613252464,"data":"3       primary       fan    1   stat     0.108     0.096    0.012      0.084     0.096   -0.013\n"}
+,{"stream_name":"stdout","time":924.613256478,"data":"4       primary       fan    1  panns     0.073     0.095   -0.021      0.109     0.103    0.006\n"}
+,{"stream_name":"stdout","time":924.613260834,"data":"5       primary       fan    1   clap     0.106     0.095    0.011      0.088     0.113   -0.026\n"}
+,{"stream_name":"stdout","time":924.613264513,"data":"6       primary       fan    2   stat     0.288     0.108    0.179      0.340     0.086    0.254\n"}
+,{"stream_name":"stdout","time":924.613268212,"data":"7       primary       fan    2  panns     0.096     0.093    0.003      0.163     0.088    0.075\n"}
+,{"stream_name":"stdout","time":924.613280262,"data":"8       primary       fan    2   clap     0.158     0.100    0.058      0.308     0.092    0.216\n"}
+,{"stream_name":"stdout","time":924.613285299,"data":"9       primary   gearbox    0   stat     0.284     0.100    0.184      0.087     0.097   -0.010\n"}
+,{"stream_name":"stdout","time":924.613289162,"data":"10      primary   gearbox    0  panns     0.330     0.098    0.232      0.444     0.104    0.340\n"}
+,{"stream_name":"stdout","time":924.613293364,"data":"11      primary   gearbox    0   clap     0.079     0.095   -0.016      0.355     0.089    0.266\n"}
+,{"stream_name":"stdout","time":924.613297152,"data":"12      primary   gearbox    1   stat     0.120     0.093    0.027      0.087     0.086    0.001\n"}
+,{"stream_name":"stdout","time":924.613301095,"data":"13      primary   gearbox    1  panns     0.237     0.099    0.138      0.108     0.108   -0.000\n"}
+,{"stream_name":"stdout","time":924.613304623,"data":"14      primary   gearbox    1   clap     0.102     0.102    0.000      0.122     0.108    0.014\n"}
+,{"stream_name":"stdout","time":924.613308281,"data":"15      primary   gearbox    2   stat     0.136     0.107    0.030      0.099     0.092    0.007\n"}
+,{"stream_name":"stdout","time":924.613312581,"data":"16      primary   gearbox    2  panns     0.128     0.095    0.033      0.113     0.102    0.011\n"}
+,{"stream_name":"stdout","time":924.613316488,"data":"17      primary   gearbox    2   clap     0.123     0.095    0.028      0.072     0.095   -0.023\n"}
+,{"stream_name":"stdout","time":924.613320187,"data":"18      primary   bearing    0   stat     0.712     0.094    0.619      0.663     0.093    0.570\n"}
+,{"stream_name":"stdout","time":924.613324212,"data":"19      primary   bearing    0  panns     0.218     0.100    0.119      0.341     0.085    0.256\n"}
+,{"stream_name":"stdout","time":924.613329585,"data":"20      primary   bearing    0   clap     0.308     0.098    0.211      0.284     0.088    0.196\n"}
+,{"stream_name":"stdout","time":924.613339826,"data":"21      primary   bearing    1   stat     0.423     0.094    0.329      0.372     0.084    0.289\n"}
+,{"stream_name":"stdout","time":924.613343928,"data":"22      primary   bearing    1  panns     0.211     0.089    0.122      0.113     0.090    0.023\n"}
+,{"stream_name":"stdout","time":924.613347795,"data":"23      primary   bearing    1   clap     0.156     0.096    0.059      0.126     0.085    0.041\n"}
+,{"stream_name":"stdout","time":924.613351936,"data":"24      primary   bearing    2   stat     0.538     0.099    0.440      0.810     0.086    0.724\n"}
+,{"stream_name":"stdout","time":924.613355704,"data":"25      primary   bearing    2  panns     0.620     0.094    0.526      0.458     0.090    0.368\n"}
+,{"stream_name":"stdout","time":924.613360895,"data":"26      primary   bearing    2   clap     0.608     0.092    0.516      0.169     0.096    0.074\n"}
+,{"stream_name":"stdout","time":924.613365262,"data":"27      primary    slider    0   stat     0.118     0.088    0.030      0.068     0.090   -0.023\n"}
+,{"stream_name":"stdout","time":924.613369846,"data":"28      primary    slider    0  panns     0.122     0.093    0.029      0.060     0.094   -0.034\n"}
+,{"stream_name":"stdout","time":924.613373915,"data":"29      primary    slider    0   clap     0.086     0.098   -0.011      0.126     0.102    0.025\n"}
+,{"stream_name":"stdout","time":924.61339113,"data":"30      primary    slider    1   stat     0.110     0.102    0.008      0.082     0.100   -0.018\n"}
+,{"stream_name":"stdout","time":924.613430307,"data":"31      primary    slider    1  panns     0.074     0.094   -0.020      0.118     0.098    0.019\n"}
+,{"stream_name":"stdout","time":924.613441915,"data":"32      primary    slider    1   clap     0.073     0.089   -0.016      0.115     0.094    0.021\n"}
+,{"stream_name":"stdout","time":924.613446266,"data":"33      primary    slider    2   stat     0.136     0.099    0.038      0.079     0.095   -0.016\n"}
+,{"stream_name":"stdout","time":924.613450387,"data":"34      primary    slider    2  panns     0.104     0.088    0.015      0.095     0.094    0.001\n"}
+,{"stream_name":"stdout","time":924.613454878,"data":"35      primary    slider    2   clap     0.074     0.094   -0.019      0.131     0.102    0.029\n"}
+,{"stream_name":"stdout","time":924.613459098,"data":"36      primary     valve    0   stat     0.106     0.094    0.012      0.120     0.096    0.025\n"}
+,{"stream_name":"stdout","time":924.613462772,"data":"37      primary     valve    0  panns     0.080     0.098   -0.018      0.466     0.098    0.369\n"}
+,{"stream_name":"stdout","time":924.613466767,"data":"38      primary     valve    0   clap     0.100     0.092    0.008      0.320     0.101    0.219\n"}
+,{"stream_name":"stdout","time":924.613470267,"data":"39      primary     valve    1   stat     0.080     0.090   -0.009      0.095     0.104   -0.008\n"}
+,{"stream_name":"stdout","time":924.613474452,"data":"40      primary     valve    1  panns     0.102     0.095    0.007      0.095     0.108   -0.013\n"}
+,{"stream_name":"stdout","time":924.613478172,"data":"41      primary     valve    1   clap     0.118     0.093    0.025      0.063     0.088   -0.025\n"}
+,{"stream_name":"stdout","time":924.613482128,"data":"42      primary     valve    2   stat     0.080     0.091   -0.011      0.129     0.094    0.035\n"}
+,{"stream_name":"stdout","time":924.613485818,"data":"43      primary     valve    2  panns     0.079     0.096   -0.018      0.144     0.103    0.041\n"}
+,{"stream_name":"stdout","time":924.61349063,"data":"44      primary     valve    2   clap     0.086     0.089   -0.003      0.097     0.095    0.002\n"}
+,{"stream_name":"stdout","time":924.613500792,"data":"45  replication    ToyCar    0   stat     0.139     0.102    0.037      0.066     0.106   -0.040\n"}
+,{"stream_name":"stdout","time":924.613505201,"data":"46  replication    ToyCar    0  panns     0.106     0.092    0.014      0.113     0.092    0.021\n"}
+,{"stream_name":"stdout","time":924.613509535,"data":"47  replication    ToyCar    0   clap     0.063     0.102   -0.039      0.137     0.091    0.046\n"}
+,{"stream_name":"stdout","time":924.613513811,"data":"48  replication    ToyCar    1   stat     0.157     0.094    0.063      0.158     0.098    0.060\n"}
+,{"stream_name":"stdout","time":924.613517732,"data":"49  replication    ToyCar    1  panns     0.092     0.096   -0.003      0.087     0.094   -0.007\n"}
+,{"stream_name":"stdout","time":924.613521689,"data":"50  replication    ToyCar    1   clap     0.119     0.090    0.029      0.074     0.094   -0.019\n"}
+,{"stream_name":"stdout","time":924.613527124,"data":"51  replication    ToyCar    2   stat     0.101     0.084    0.017      0.105     0.098    0.007\n"}
+,{"stream_name":"stdout","time":924.613531869,"data":"52  replication    ToyCar    2  panns     0.106     0.105    0.000      0.071     0.091   -0.020\n"}
+,{"stream_name":"stdout","time":924.61353615,"data":"53  replication    ToyCar    2   clap     0.126     0.099    0.027      0.058     0.112   -0.054\n"}
+,{"stream_name":"stdout","time":924.613540154,"data":"54  replication  ToyTrain    0   stat     0.104     0.097    0.007      0.129     0.081    0.048\n"}
+,{"stream_name":"stdout","time":924.613544044,"data":"55  replication  ToyTrain    0  panns     0.127     0.090    0.037      0.080     0.089   -0.008\n"}
+,{"stream_name":"stdout","time":924.613548044,"data":"56  replication  ToyTrain    0   clap     0.090     0.094   -0.004      0.125     0.096    0.029\n"}
+,{"stream_name":"stdout","time":924.613551872,"data":"57  replication  ToyTrain    1   stat     0.116     0.091    0.025      0.052     0.088   -0.037\n"}
+,{"stream_name":"stdout","time":924.613556126,"data":"58  replication  ToyTrain    1  panns     0.106     0.109   -0.002      0.098     0.100   -0.002\n"}
+,{"stream_name":"stdout","time":924.613560417,"data":"59  replication  ToyTrain    1   clap     0.100     0.093    0.007      0.057     0.090   -0.033\n"}
+,{"stream_name":"stdout","time":924.61356433,"data":"60  replication  ToyTrain    2   stat     0.089     0.094   -0.004      0.080     0.089   -0.009\n"}
+,{"stream_name":"stdout","time":924.613568558,"data":"61  replication  ToyTrain    2  panns     0.047     0.095   -0.048      0.146     0.097    0.049\n"}
+,{"stream_name":"stdout","time":924.613572475,"data":"62  replication  ToyTrain    2   clap     0.106     0.091    0.015      0.105     0.096    0.009\n"}
+,{"stream_name":"stdout","time":924.613576258,"data":"\n"}
+,{"stream_name":"stdout","time":924.613580235,"data":"== a1_spread\n"}
+,{"stream_name":"stdout","time":924.613584039,"data":"           role       dom  sec    det  train   test  ratio\n"}
+,{"stream_name":"stdout","time":924.613587808,"data":"0       primary       fan    0   stat  0.453  0.203  0.448\n"}
+,{"stream_name":"stdout","time":924.613591796,"data":"1       primary       fan    0  panns  0.045  0.043  0.947\n"}
+,{"stream_name":"stdout","time":924.613596474,"data":"2       primary       fan    0   clap  0.050  0.047  0.939\n"}
+,{"stream_name":"stdout","time":924.613600781,"data":"3       primary       fan    1   stat  0.899  0.884  0.984\n"}
+,{"stream_name":"stdout","time":924.613604915,"data":"4       primary       fan    1  panns  0.103  0.092  0.891\n"}
+,{"stream_name":"stdout","time":924.613609815,"data":"5       primary       fan    1   clap  0.202  0.209  1.033\n"}
+,{"stream_name":"stdout","time":924.613614166,"data":"6       primary       fan    2   stat  0.604  0.306  0.506\n"}
+,{"stream_name":"stdout","time":924.613622835,"data":"7       primary       fan    2  panns  0.021  0.021  0.993\n"}
+,{"stream_name":"stdout","time":924.613628132,"data":"8       primary       fan    2   clap  0.057  0.063  1.106\n"}
+,{"stream_name":"stdout","time":924.61363223,"data":"9       primary   gearbox    0   stat  0.600  0.438  0.730\n"}
+,{"stream_name":"stdout","time":924.613636121,"data":"10      primary   gearbox    0  panns  0.101  0.090  0.890\n"}
+,{"stream_name":"stdout","time":924.613639699,"data":"11      primary   gearbox    0   clap  0.109  0.094  0.863\n"}
+,{"stream_name":"stdout","time":924.613643527,"data":"12      primary   gearbox    1   stat  1.004  0.940  0.936\n"}
+,{"stream_name":"stdout","time":924.61364762,"data":"13      primary   gearbox    1  panns  0.137  0.147  1.075\n"}
+,{"stream_name":"stdout","time":924.613652178,"data":"14      primary   gearbox    1   clap  0.185  0.185  0.997\n"}
+,{"stream_name":"stdout","time":924.613656361,"data":"15      primary   gearbox    2   stat  0.832  0.836  1.005\n"}
+,{"stream_name":"stdout","time":924.613660562,"data":"16      primary   gearbox    2  panns  0.133  0.140  1.056\n"}
+,{"stream_name":"stdout","time":924.613664619,"data":"17      primary   gearbox    2   clap  0.221  0.222  1.003\n"}
+,{"stream_name":"stdout","time":924.613668884,"data":"18      primary   bearing    0   stat  0.410  0.174  0.425\n"}
+,{"stream_name":"stdout","time":924.61367297,"data":"19      primary   bearing    0  panns  0.016  0.011  0.703\n"}
+,{"stream_name":"stdout","time":924.61367709,"data":"20      primary   bearing    0   clap  0.030  0.030  0.996\n"}
+,{"stream_name":"stdout","time":924.613681249,"data":"21      primary   bearing    1   stat  0.486  0.337  0.694\n"}
+,{"stream_name":"stdout","time":924.613685798,"data":"22      primary   bearing    1  panns  0.017  0.022  1.309\n"}
+,{"stream_name":"stdout","time":924.61368981,"data":"23      primary   bearing    1   clap  0.043  0.048  1.100\n"}
+,{"stream_name":"stdout","time":924.613705224,"data":"24      primary   bearing    2   stat  0.639  0.167  0.261\n"}
+,{"stream_name":"stdout","time":924.613709264,"data":"25      primary   bearing    2  panns  0.018  0.018  1.004\n"}
+,{"stream_name":"stdout","time":924.613713007,"data":"26      primary   bearing    2   clap  0.037  0.040  1.090\n"}
+,{"stream_name":"stdout","time":924.613716801,"data":"27      primary    slider    0   stat  0.591  0.589  0.997\n"}
+,{"stream_name":"stdout","time":924.613720612,"data":"28      primary    slider    0  panns  0.116  0.107  0.923\n"}
+,{"stream_name":"stdout","time":924.613724524,"data":"29      primary    slider    0   clap  0.150  0.125  0.833\n"}
+,{"stream_name":"stdout","time":924.613727987,"data":"30      primary    slider    1   stat  0.925  0.885  0.956\n"}
+,{"stream_name":"stdout","time":924.613731645,"data":"31      primary    slider    1  panns  0.113  0.114  1.011\n"}
+,{"stream_name":"stdout","time":924.61373573,"data":"32      primary    slider    1   clap  0.159  0.158  0.998\n"}
+,{"stream_name":"stdout","time":924.613739542,"data":"33      primary    slider    2   stat  0.840  0.885  1.054\n"}
+,{"stream_name":"stdout","time":924.613743392,"data":"34      primary    slider    2  panns  0.116  0.150  1.292\n"}
+,{"stream_name":"stdout","time":924.61374706,"data":"35      primary    slider    2   clap  0.136  0.153  1.125\n"}
+,{"stream_name":"stdout","time":924.613750612,"data":"36      primary     valve    0   stat  0.904  0.935  1.034\n"}
+,{"stream_name":"stdout","time":924.613754446,"data":"37      primary     valve    0  panns  0.113  0.068  0.602\n"}
+,{"stream_name":"stdout","time":924.613763643,"data":"38      primary     valve    0   clap  0.239  0.171  0.717\n"}
+,{"stream_name":"stdout","time":924.613767599,"data":"39      primary     valve    1   stat  1.024  1.066  1.041\n"}
+,{"stream_name":"stdout","time":924.613771476,"data":"40      primary     valve    1  panns  0.086  0.087  1.006\n"}
+,{"stream_name":"stdout","time":924.613775209,"data":"41      primary     valve    1   clap  0.222  0.220  0.991\n"}
+,{"stream_name":"stdout","time":924.613778991,"data":"42      primary     valve    2   stat  0.983  0.989  1.006\n"}
+,{"stream_name":"stdout","time":924.613782675,"data":"43      primary     valve    2  panns  0.070  0.063  0.901\n"}
+,{"stream_name":"stdout","time":924.613786311,"data":"44      primary     valve    2   clap  0.147  0.155  1.057\n"}
+,{"stream_name":"stdout","time":924.613790139,"data":"45  replication    ToyCar    0   stat  0.720  0.664  0.921\n"}
+,{"stream_name":"stdout","time":924.613793887,"data":"46  replication    ToyCar    0  panns  0.084  0.080  0.947\n"}
+,{"stream_name":"stdout","time":924.613797676,"data":"47  replication    ToyCar    0   clap  0.146  0.121  0.835\n"}
+,{"stream_name":"stdout","time":924.61380157,"data":"48  replication    ToyCar    1   stat  0.751  0.535  0.713\n"}
+,{"stream_name":"stdout","time":924.613806847,"data":"49  replication    ToyCar    1  panns  0.078  0.068  0.876\n"}
+,{"stream_name":"stdout","time":924.613810647,"data":"50  replication    ToyCar    1   clap  0.134  0.141  1.052\n"}
+,{"stream_name":"stdout","time":924.613814991,"data":"51  replication    ToyCar    2   stat  0.843  0.738  0.875\n"}
+,{"stream_name":"stdout","time":924.613819169,"data":"52  replication    ToyCar    2  panns  0.066  0.061  0.932\n"}
+,{"stream_name":"stdout","time":924.613822954,"data":"53  replication    ToyCar    2   clap  0.117  0.128  1.097\n"}
+,{"stream_name":"stdout","time":924.613826925,"data":"54  replication  ToyTrain    0   stat  0.675  0.756  1.120\n"}
+,{"stream_name":"stdout","time":924.61383062,"data":"55  replication  ToyTrain    0  panns  0.120  0.138  1.145\n"}
+,{"stream_name":"stdout","time":924.613834328,"data":"56  replication  ToyTrain    0   clap  0.197  0.199  1.009\n"}
+,{"stream_name":"stdout","time":924.613838023,"data":"57  replication  ToyTrain    1   stat  0.826  0.874  1.057\n"}
+,{"stream_name":"stdout","time":924.613841751,"data":"58  replication  ToyTrain    1  panns  0.126  0.142  1.125\n"}
+,{"stream_name":"stdout","time":924.613845241,"data":"59  replication  ToyTrain    1   clap  0.205  0.219  1.070\n"}
+,{"stream_name":"stdout","time":924.613848704,"data":"60  replication  ToyTrain    2   stat  1.007  0.959  0.952\n"}
+,{"stream_name":"stdout","time":924.613852283,"data":"61  replication  ToyTrain    2  panns  0.131  0.113  0.868\n"}
+,{"stream_name":"stdout","time":924.613855986,"data":"62  replication  ToyTrain    2   clap  0.202  0.197  0.978\n"}
+,{"stream_name":"stdout","time":924.61386055,"data":"\n"}
+,{"stream_name":"stdout","time":924.613864001,"data":"== a2\n"}
+,{"stream_name":"stdout","time":924.613867807,"data":"           role       dom  sec  best_train_median  best_test_median  best_train_max  best_test_max  train_clips_with_copy_90  test_clips_with_copy_90  train_clips_with_copy_95  test_clips_with_copy_95  train_clips_with_copy_99  test_clips_with_copy_99\n"}
+,{"stream_name":"stdout","time":924.613875012,"data":"0       primary       fan    0              0.138             0.133           0.393          0.189                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.61387979,"data":"1       primary       fan    1              0.149             0.137           0.824          0.807                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613888552,"data":"2       primary       fan    2              0.158             0.150           0.561          0.427                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613896447,"data":"3       primary   gearbox    0              0.347             0.198           0.671          0.647                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.61390183,"data":"4       primary   gearbox    1              0.420             0.285           0.791          0.616                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613906935,"data":"5       primary   gearbox    2              0.259             0.203           0.876          0.745                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613911881,"data":"6       primary   bearing    0              0.123             0.120           0.666          0.465                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613916827,"data":"7       primary   bearing    1              0.111             0.109           0.745          0.328                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613921788,"data":"8       primary   bearing    2              0.128             0.120           0.653          0.545                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613926327,"data":"9       primary    slider    0              0.673             0.710           0.960          0.939                       176                        9                        12                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613931172,"data":"10      primary    slider    1              0.637             0.618           0.875          0.812                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613935789,"data":"11      primary    slider    2              0.536             0.531           0.821          0.798                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613946072,"data":"12      primary     valve    0              0.523             0.532           0.892          0.797                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613951004,"data":"13      primary     valve    1              0.341             0.336           0.885          0.795                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613959824,"data":"14      primary     valve    2              0.616             0.646           0.847          0.783                         0                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613964247,"data":"15  replication    ToyCar    0              0.832             0.845           0.949          0.941                        59                        3                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613968997,"data":"16  replication    ToyCar    1              0.836             0.838           0.919          0.938                        14                        3                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613973298,"data":"17  replication    ToyCar    2              0.836             0.825           0.945          0.898                        14                        0                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.61397789,"data":"18  replication  ToyTrain    0              0.782             0.775           0.950          0.903                        45                        1                         0                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613982434,"data":"19  replication  ToyTrain    1              0.809             0.806           0.958          0.896                        41                        0                         6                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613992358,"data":"20  replication  ToyTrain    2              0.840             0.832           0.964          0.927                        45                        2                        10                        0                         0                        0\n"}
+,{"stream_name":"stdout","time":924.613997047,"data":"\n"}
+,{"stream_name":"stdout","time":924.61400107,"data":"== a3\n"}
+,{"stream_name":"stdout","time":924.614005132,"data":"           role       dom  sec  test_clips  level_db  level_null95  rms_db  rms_null95  rms_shape_db  rms_shape_null95  rms_q10_db  rms_q90_db  rms_sd_db  fault_level_db  fault_rms_db\n"}
+,{"stream_name":"stdout","time":924.614009291,"data":"0       primary       fan    0          50    -1.594         0.098   2.043       0.321         1.279             0.316       1.931       2.171      0.192           1.301         1.739\n"}
+,{"stream_name":"stdout","time":924.614013221,"data":"1       primary       fan    1          50     0.323         0.467   0.577       0.821         0.478             0.680       0.640       0.561      0.095          -0.164         0.616\n"}
+,{"stream_name":"stdout","time":924.614017325,"data":"2       primary       fan    2          50    -0.022         0.081   1.026       0.222         1.025             0.214       0.994       1.116      0.141          -0.317         1.455\n"}
+,{"stream_name":"stdout","time":924.61402179,"data":"3       primary   gearbox    0          50    -0.404         0.211   0.984       0.451         0.897             0.422       1.097       1.029      0.303           0.226         0.978\n"}
+,{"stream_name":"stdout","time":924.614026678,"data":"4       primary   gearbox    1          50    -0.033         0.376   0.543       0.641         0.542             0.568       0.503       0.618      0.122           0.671         1.040\n"}
+,{"stream_name":"stdout","time":924.614030821,"data":"5       primary   gearbox    2          50    -0.474         0.378   0.778       0.697         0.616             0.617       0.740       0.876      0.110           1.864         2.409\n"}
+,{"stream_name":"stdout","time":924.614038733,"data":"6       primary   bearing    0          50    -0.690         0.114   2.230       0.291         2.120             0.276       2.309       2.179      0.202           0.629         1.374\n"}
+,{"stream_name":"stdout","time":924.614043067,"data":"7       primary   bearing    1          50    -0.274         0.126   1.125       0.341         1.091             0.328       1.215       1.070      0.141           0.345         1.342\n"}
+,{"stream_name":"stdout","time":924.614049091,"data":"8       primary   bearing    2          50     0.191         0.088   2.178       0.284         2.170             0.273       2.382       2.032      0.290           0.200         1.434\n"}
+,{"stream_name":"stdout","time":924.614053616,"data":"9       primary    slider    0          50     0.384         0.301   0.612       0.501         0.477             0.454       0.532       0.766      0.218          -0.104         1.206\n"}
+,{"stream_name":"stdout","time":924.614058239,"data":"10      primary    slider    1          50     0.175         0.390   0.380       0.630         0.338             0.555       0.486       0.397      0.170          -0.130         0.806\n"}
+,{"stream_name":"stdout","time":924.614063062,"data":"11      primary    slider    2          50     0.266         0.425   0.482       0.740         0.402             0.625       0.498       0.510      0.125           1.058         1.537\n"}
+,{"stream_name":"stdout","time":924.614067737,"data":"12      primary     valve    0          50    -0.072         0.585   0.419       0.850         0.413             0.718       0.434       0.697      0.115          -0.168         0.554\n"}
+,{"stream_name":"stdout","time":924.614072755,"data":"13      primary     valve    1          50     0.188         0.487   0.387       0.829         0.339             0.702       0.351       0.478      0.086          -0.183         0.598\n"}
+,{"stream_name":"stdout","time":924.614077286,"data":"14      primary     valve    2          50     0.243         0.505   0.605       0.773         0.554             0.664       0.582       0.647      0.081          -0.167         0.565\n"}
+,{"stream_name":"stdout","time":924.614081498,"data":"15  replication    ToyCar    0          47     0.353         0.558   0.496       0.600         0.348             0.272       0.371       0.584      0.150           0.292         0.555\n"}
+,{"stream_name":"stdout","time":924.614085594,"data":"16  replication    ToyCar    1          50     0.602         0.627   0.854       0.657         0.606             0.251       0.730       0.936      0.187           0.750         0.970\n"}
+,{"stream_name":"stdout","time":924.614089902,"data":"17  replication    ToyCar    2          50    -0.663         0.580   0.727       0.605         0.298             0.230       0.805       0.739      0.156           1.373         1.723\n"}
+,{"stream_name":"stdout","time":924.614095213,"data":"18  replication  ToyTrain    0          47    -0.023         0.314   0.504       0.612         0.503             0.541       0.529       0.480      0.099           0.108         0.632\n"}
+,{"stream_name":"stdout","time":924.614099698,"data":"19  replication  ToyTrain    1          50    -0.187         0.301   0.351       0.604         0.297             0.536       0.390       0.357      0.111           0.451         0.810\n"}
+,{"stream_name":"stdout","time":924.614104642,"data":"20  replication  ToyTrain    2          50    -0.150         0.239   0.472       0.557         0.447             0.553       0.429       0.586      0.195           0.697         1.052\n"}
+,{"stream_name":"stdout","time":924.614109056,"data":"\n"}
+,{"stream_name":"stdout","time":924.61411271,"data":"== a4\n"}
+,{"stream_name":"stdout","time":924.61411655,"data":"            role       dom  sec           variant  far_test  far_pool    gap\n"}
+,{"stream_name":"stdout","time":924.614124789,"data":"0        primary       fan    0               all     0.986     0.095  0.890\n"}
+,{"stream_name":"stdout","time":924.614129588,"data":"1        primary       fan    0     level_removed     0.568     0.093  0.475\n"}
+,{"stream_name":"stdout","time":924.614133454,"data":"2        primary       fan    0        means_only     1.000     0.103  0.897\n"}
+,{"stream_name":"stdout","time":924.614137552,"data":"3        primary       fan    0          sds_only     0.316     0.099  0.217\n"}
+,{"stream_name":"stdout","time":924.614141715,"data":"4        primary       fan    0     without_top32     0.484     0.097  0.387\n"}
+,{"stream_name":"stdout","time":924.614145503,"data":"5        primary       fan    0  without_random32     0.992     0.096  0.896\n"}
+,{"stream_name":"stdout","time":924.614149315,"data":"6        primary       fan    1               all     0.101     0.097  0.003\n"}
+,{"stream_name":"stdout","time":924.614153612,"data":"7        primary       fan    1     level_removed     0.084     0.097 -0.013\n"}
+,{"stream_name":"stdout","time":924.614158147,"data":"8        primary       fan    1        means_only     0.101     0.093  0.008\n"}
+,{"stream_name":"stdout","time":924.614162481,"data":"9        primary       fan    1          sds_only     0.134     0.094  0.040\n"}
+,{"stream_name":"stdout","time":924.614166778,"data":"10       primary       fan    1     without_top32     0.093     0.100 -0.007\n"}
+,{"stream_name":"stdout","time":924.614171092,"data":"11       primary       fan    1  without_random32     0.097     0.098 -0.000\n"}
+,{"stream_name":"stdout","time":924.614175304,"data":"12       primary       fan    2               all     0.628     0.102  0.526\n"}
+,{"stream_name":"stdout","time":924.614179705,"data":"13       primary       fan    2     level_removed     0.604     0.098  0.506\n"}
+,{"stream_name":"stdout","time":924.614183924,"data":"14       primary       fan    2        means_only     0.927     0.097  0.830\n"}
+,{"stream_name":"stdout","time":924.614188167,"data":"15       primary       fan    2          sds_only     0.097     0.096  0.001\n"}
+,{"stream_name":"stdout","time":924.614192292,"data":"16       primary       fan    2     without_top32     0.288     0.102  0.186\n"}
+,{"stream_name":"stdout","time":924.614196407,"data":"17       primary       fan    2  without_random32     0.628     0.101  0.527\n"}
+,{"stream_name":"stdout","time":924.614201698,"data":"18       primary   gearbox    0               all     0.569     0.096  0.473\n"}
+,{"stream_name":"stdout","time":924.614205707,"data":"19       primary   gearbox    0     level_removed     0.611     0.094  0.516\n"}
+,{"stream_name":"stdout","time":924.614209712,"data":"20       primary   gearbox    0        means_only     0.308     0.096  0.212\n"}
+,{"stream_name":"stdout","time":924.614213703,"data":"21       primary   gearbox    0          sds_only     0.212     0.099  0.113\n"}
+,{"stream_name":"stdout","time":924.614217878,"data":"22       primary   gearbox    0     without_top32     0.461     0.097  0.364\n"}
+,{"stream_name":"stdout","time":924.614222645,"data":"23       primary   gearbox    0  without_random32     0.573     0.099  0.474\n"}
+,{"stream_name":"stdout","time":924.614226943,"data":"24       primary   gearbox    1               all     0.120     0.097  0.024\n"}
+,{"stream_name":"stdout","time":924.614231132,"data":"25       primary   gearbox    1     level_removed     0.130     0.101  0.028\n"}
+,{"stream_name":"stdout","time":924.61423523,"data":"26       primary   gearbox    1        means_only     0.051     0.095 -0.044\n"}
+,{"stream_name":"stdout","time":924.61423945,"data":"27       primary   gearbox    1          sds_only     0.078     0.096 -0.018\n"}
+,{"stream_name":"stdout","time":924.614248442,"data":"28       primary   gearbox    1     without_top32     0.098     0.096  0.001\n"}
+,{"stream_name":"stdout","time":924.614252796,"data":"29       primary   gearbox    1  without_random32     0.136     0.097  0.039\n"}
+,{"stream_name":"stdout","time":924.614256909,"data":"30       primary   gearbox    2               all     0.120     0.102  0.018\n"}
+,{"stream_name":"stdout","time":924.614260893,"data":"31       primary   gearbox    2     level_removed     0.136     0.103  0.032\n"}
+,{"stream_name":"stdout","time":924.614264961,"data":"32       primary   gearbox    2        means_only     0.134     0.096  0.038\n"}
+,{"stream_name":"stdout","time":924.614269264,"data":"33       primary   gearbox    2          sds_only     0.118     0.098  0.020\n"}
+,{"stream_name":"stdout","time":924.614273337,"data":"34       primary   gearbox    2     without_top32     0.096     0.102 -0.006\n"}
+,{"stream_name":"stdout","time":924.614277258,"data":"35       primary   gearbox    2  without_random32     0.120     0.101  0.019\n"}
+,{"stream_name":"stdout","time":924.614281722,"data":"36       primary   bearing    0               all     1.000     0.098  0.902\n"}
+,{"stream_name":"stdout","time":924.614285804,"data":"37       primary   bearing    0     level_removed     1.000     0.097  0.903\n"}
+,{"stream_name":"stdout","time":924.614289902,"data":"38       primary   bearing    0        means_only     1.000     0.099  0.901\n"}
+,{"stream_name":"stdout","time":924.614293994,"data":"39       primary   bearing    0          sds_only     0.921     0.096  0.825\n"}
+,{"stream_name":"stdout","time":924.614298028,"data":"40       primary   bearing    0     without_top32     0.777     0.096  0.681\n"}
+,{"stream_name":"stdout","time":924.614302184,"data":"41       primary   bearing    0  without_random32     1.000     0.095  0.905\n"}
+,{"stream_name":"stdout","time":924.61430623,"data":"42       primary   bearing    1               all     0.724     0.098  0.626\n"}
+,{"stream_name":"stdout","time":924.614310266,"data":"43       primary   bearing    1     level_removed     0.782     0.096  0.687\n"}
+,{"stream_name":"stdout","time":924.614314244,"data":"44       primary   bearing    1        means_only     0.777     0.090  0.687\n"}
+,{"stream_name":"stdout","time":924.614317898,"data":"45       primary   bearing    1          sds_only     0.691     0.095  0.597\n"}
+,{"stream_name":"stdout","time":924.614321695,"data":"46       primary   bearing    1     without_top32     0.376     0.099  0.277\n"}
+,{"stream_name":"stdout","time":924.614325515,"data":"47       primary   bearing    1  without_random32     0.779     0.093  0.686\n"}
+,{"stream_name":"stdout","time":924.614329567,"data":"48       primary   bearing    2               all     0.914     0.100  0.813\n"}
+,{"stream_name":"stdout","time":924.614334158,"data":"49       primary   bearing    2     level_removed     0.915     0.101  0.813\n"}
+,{"stream_name":"stdout","time":924.614337788,"data":"50       primary   bearing    2        means_only     0.983     0.099  0.884\n"}
+,{"stream_name":"stdout","time":924.614341763,"data":"51       primary   bearing    2          sds_only     0.725     0.102  0.624\n"}
+,{"stream_name":"stdout","time":924.614345761,"data":"52       primary   bearing    2     without_top32     0.677     0.099  0.578\n"}
+,{"stream_name":"stdout","time":924.614349612,"data":"53       primary   bearing    2  without_random32     0.889     0.101  0.788\n"}
+,{"stream_name":"stdout","time":924.614353669,"data":"54       primary    slider    0               all     0.113     0.100  0.013\n"}
+,{"stream_name":"stdout","time":924.614357743,"data":"55       primary    slider    0     level_removed     0.114     0.102  0.012\n"}
+,{"stream_name":"stdout","time":924.614366361,"data":"56       primary    slider    0        means_only     0.124     0.099  0.025\n"}
+,{"stream_name":"stdout","time":924.614371027,"data":"57       primary    slider    0          sds_only     0.121     0.097  0.024\n"}
+,{"stream_name":"stdout","time":924.614375045,"data":"58       primary    slider    0     without_top32     0.104     0.100  0.004\n"}
+,{"stream_name":"stdout","time":924.614378611,"data":"59       primary    slider    0  without_random32     0.112     0.099  0.013\n"}
+,{"stream_name":"stdout","time":924.614382226,"data":"60       primary    slider    1               all     0.070     0.092 -0.022\n"}
+,{"stream_name":"stdout","time":924.614385904,"data":"61       primary    slider    1     level_removed     0.059     0.093 -0.034\n"}
+,{"stream_name":"stdout","time":924.614389875,"data":"62       primary    slider    1        means_only     0.051     0.094 -0.042\n"}
+,{"stream_name":"stdout","time":924.614393461,"data":"63       primary    slider    1          sds_only     0.112     0.094  0.018\n"}
+,{"stream_name":"stdout","time":924.61443511,"data":"64       primary    slider    1     without_top32     0.075     0.092 -0.016\n"}
+,{"stream_name":"stdout","time":924.614439739,"data":"65       primary    slider    1  without_random32     0.079     0.090 -0.011\n"}
+,{"stream_name":"stdout","time":924.614443993,"data":"66       primary    slider    2               all     0.171     0.100  0.071\n"}
+,{"stream_name":"stdout","time":924.614447572,"data":"67       primary    slider    2     level_removed     0.161     0.100  0.060\n"}
+,{"stream_name":"stdout","time":924.614451414,"data":"68       primary    slider    2        means_only     0.193     0.103  0.091\n"}
+,{"stream_name":"stdout","time":924.614455742,"data":"69       primary    slider    2          sds_only     0.113     0.101  0.012\n"}
+,{"stream_name":"stdout","time":924.614459568,"data":"70       primary    slider    2     without_top32     0.162     0.099  0.063\n"}
+,{"stream_name":"stdout","time":924.61446314,"data":"71       primary    slider    2  without_random32     0.170     0.100  0.070\n"}
+,{"stream_name":"stdout","time":924.61446779,"data":"72       primary     valve    0               all     0.078     0.097 -0.019\n"}
+,{"stream_name":"stdout","time":924.614471706,"data":"73       primary     valve    0     level_removed     0.072     0.097 -0.025\n"}
+,{"stream_name":"stdout","time":924.614475375,"data":"74       primary     valve    0        means_only     0.077     0.095 -0.018\n"}
+,{"stream_name":"stdout","time":924.614485093,"data":"75       primary     valve    0          sds_only     0.115     0.095  0.020\n"}
+,{"stream_name":"stdout","time":924.614489507,"data":"76       primary     valve    0     without_top32     0.078     0.092 -0.014\n"}
+,{"stream_name":"stdout","time":924.614493048,"data":"77       primary     valve    0  without_random32     0.098     0.096  0.002\n"}
+,{"stream_name":"stdout","time":924.614496884,"data":"78       primary     valve    1               all     0.050     0.095 -0.045\n"}
+,{"stream_name":"stdout","time":924.614500532,"data":"79       primary     valve    1     level_removed     0.060     0.098 -0.038\n"}
+,{"stream_name":"stdout","time":924.614504372,"data":"80       primary     valve    1        means_only     0.089     0.098 -0.009\n"}
+,{"stream_name":"stdout","time":924.614508682,"data":"81       primary     valve    1          sds_only     0.069     0.105 -0.036\n"}
+,{"stream_name":"stdout","time":924.614513764,"data":"82       primary     valve    1     without_top32     0.056     0.096 -0.040\n"}
+,{"stream_name":"stdout","time":924.614537853,"data":"83       primary     valve    1  without_random32     0.045     0.096 -0.051\n"}
+,{"stream_name":"stdout","time":924.614543148,"data":"84       primary     valve    2               all     0.075     0.098 -0.023\n"}
+,{"stream_name":"stdout","time":924.614567803,"data":"85       primary     valve    2     level_removed     0.083     0.098 -0.015\n"}
+,{"stream_name":"stdout","time":924.614572355,"data":"86       primary     valve    2        means_only     0.100     0.098  0.002\n"}
+,{"stream_name":"stdout","time":924.614576417,"data":"87       primary     valve    2          sds_only     0.087     0.104 -0.018\n"}
+,{"stream_name":"stdout","time":924.614580485,"data":"88       primary     valve    2     without_top32     0.069     0.101 -0.032\n"}
+,{"stream_name":"stdout","time":924.614584231,"data":"89       primary     valve    2  without_random32     0.060     0.096 -0.035\n"}
+,{"stream_name":"stdout","time":924.614588527,"data":"90   replication    ToyCar    0               all     0.235     0.100  0.135\n"}
+,{"stream_name":"stdout","time":924.614592407,"data":"91   replication    ToyCar    0     level_removed     0.372     0.100  0.272\n"}
+,{"stream_name":"stdout","time":924.614596456,"data":"92   replication    ToyCar    0        means_only     0.265     0.096  0.169\n"}
+,{"stream_name":"stdout","time":924.614600104,"data":"93   replication    ToyCar    0          sds_only     0.233     0.095  0.138\n"}
+,{"stream_name":"stdout","time":924.614603797,"data":"94   replication    ToyCar    0     without_top32     0.220     0.101  0.119\n"}
+,{"stream_name":"stdout","time":924.614607401,"data":"95   replication    ToyCar    0  without_random32     0.220     0.096  0.124\n"}
+,{"stream_name":"stdout","time":924.614611541,"data":"96   replication    ToyCar    1               all     0.236     0.097  0.139\n"}
+,{"stream_name":"stdout","time":924.61461525,"data":"97   replication    ToyCar    1     level_removed     0.304     0.096  0.208\n"}
+,{"stream_name":"stdout","time":924.614620291,"data":"98   replication    ToyCar    1        means_only     0.334     0.093  0.241\n"}
+,{"stream_name":"stdout","time":924.614624416,"data":"99   replication    ToyCar    1          sds_only     0.143     0.090  0.053\n"}
+,{"stream_name":"stdout","time":924.614629313,"data":"100  replication    ToyCar    1     without_top32     0.172     0.098  0.075\n"}
+,{"stream_name":"stdout","time":924.614633594,"data":"101  replication    ToyCar    1  without_random32     0.229     0.098  0.131\n"}
+,{"stream_name":"stdout","time":924.614637783,"data":"102  replication    ToyCar    2               all     0.138     0.096  0.042\n"}
+,{"stream_name":"stdout","time":924.614644454,"data":"103  replication    ToyCar    2     level_removed     0.114     0.090  0.024\n"}
+,{"stream_name":"stdout","time":924.614649182,"data":"104  replication    ToyCar    2        means_only     0.183     0.095  0.089\n"}
+,{"stream_name":"stdout","time":924.614652966,"data":"105  replication    ToyCar    2          sds_only     0.100     0.094  0.006\n"}
+,{"stream_name":"stdout","time":924.614656972,"data":"106  replication    ToyCar    2     without_top32     0.139     0.098  0.040\n"}
+,{"stream_name":"stdout","time":924.614661048,"data":"107  replication    ToyCar    2  without_random32     0.137     0.098  0.039\n"}
+,{"stream_name":"stdout","time":924.614665046,"data":"108  replication  ToyTrain    0               all     0.126     0.092  0.033\n"}
+,{"stream_name":"stdout","time":924.61466921,"data":"109  replication  ToyTrain    0     level_removed     0.142     0.096  0.046\n"}
+,{"stream_name":"stdout","time":924.614672931,"data":"110  replication  ToyTrain    0        means_only     0.115     0.093  0.022\n"}
+,{"stream_name":"stdout","time":924.614683595,"data":"111  replication  ToyTrain    0          sds_only     0.178     0.092  0.086\n"}
+,{"stream_name":"stdout","time":924.61468781,"data":"112  replication  ToyTrain    0     without_top32     0.129     0.093  0.036\n"}
+,{"stream_name":"stdout","time":924.614691775,"data":"113  replication  ToyTrain    0  without_random32     0.127     0.095  0.032\n"}
+,{"stream_name":"stdout","time":924.614695932,"data":"114  replication  ToyTrain    1               all     0.121     0.096  0.024\n"}
+,{"stream_name":"stdout","time":924.614699981,"data":"115  replication  ToyTrain    1     level_removed     0.102     0.097  0.005\n"}
+,{"stream_name":"stdout","time":924.61470443,"data":"116  replication  ToyTrain    1        means_only     0.128     0.100  0.028\n"}
+,{"stream_name":"stdout","time":924.614708438,"data":"117  replication  ToyTrain    1          sds_only     0.110     0.092  0.019\n"}
+,{"stream_name":"stdout","time":924.614712745,"data":"118  replication  ToyTrain    1     without_top32     0.129     0.095  0.034\n"}
+,{"stream_name":"stdout","time":924.614717087,"data":"119  replication  ToyTrain    1  without_random32     0.123     0.095  0.028\n"}
+,{"stream_name":"stdout","time":924.614720944,"data":"120  replication  ToyTrain    2               all     0.088     0.100 -0.012\n"}
+,{"stream_name":"stdout","time":924.614725005,"data":"121  replication  ToyTrain    2     level_removed     0.069     0.099 -0.030\n"}
+,{"stream_name":"stdout","time":924.614729127,"data":"122  replication  ToyTrain    2        means_only     0.084     0.098 -0.014\n"}
+,{"stream_name":"stdout","time":924.614733667,"data":"123  replication  ToyTrain    2          sds_only     0.085     0.101 -0.016\n"}
+,{"stream_name":"stdout","time":924.61473781,"data":"124  replication  ToyTrain    2     without_top32     0.087     0.099 -0.012\n"}
+,{"stream_name":"stdout","time":924.614741804,"data":"125  replication  ToyTrain    2  without_random32     0.091     0.104 -0.013\n"}
+,{"stream_name":"stdout","time":924.614745728,"data":"\n"}
+,{"stream_name":"stdout","time":924.614749624,"data":"== a5\n"}
+,{"stream_name":"stdout","time":924.614753516,"data":"           role       dom  sec    det  auc_test  auc_unused\n"}
+,{"stream_name":"stdout","time":924.614757538,"data":"0       primary       fan    0   stat     0.534       0.998\n"}
+,{"stream_name":"stdout","time":924.614761987,"data":"1       primary       fan    0  panns     0.561       0.878\n"}
+,{"stream_name":"stdout","time":924.61476568,"data":"2       primary       fan    0   clap     0.625       0.867\n"}
+,{"stream_name":"stdout","time":924.614770255,"data":"3       primary       fan    1   stat     0.613       0.611\n"}
+,{"stream_name":"stdout","time":924.614774055,"data":"4       primary       fan    1  panns     0.572       0.564\n"}
+,{"stream_name":"stdout","time":924.614778024,"data":"5       primary       fan    1   clap     0.597       0.587\n"}
+,{"stream_name":"stdout","time":924.61478215,"data":"6       primary       fan    2   stat     0.560       0.869\n"}
+,{"stream_name":"stdout","time":924.614785889,"data":"7       primary       fan    2  panns     0.709       0.847\n"}
+,{"stream_name":"stdout","time":924.614790267,"data":"8       primary       fan    2   clap     0.752       0.871\n"}
+,{"stream_name":"stdout","time":924.614794738,"data":"9       primary   gearbox    0   stat     0.435       0.820\n"}
+,{"stream_name":"stdout","time":924.614798815,"data":"10      primary   gearbox    0  panns     0.487       0.953\n"}
+,{"stream_name":"stdout","time":924.614803481,"data":"11      primary   gearbox    0   clap     0.774       0.881\n"}
+,{"stream_name":"stdout","time":924.614808079,"data":"12      primary   gearbox    1   stat     0.690       0.749\n"}
+,{"stream_name":"stdout","time":924.614816498,"data":"13      primary   gearbox    1  panns     0.565       0.820\n"}
+,{"stream_name":"stdout","time":924.61482085,"data":"14      primary   gearbox    1   clap     0.640       0.780\n"}
+,{"stream_name":"stdout","time":924.614825042,"data":"15      primary   gearbox    2   stat     0.745       0.815\n"}
+,{"stream_name":"stdout","time":924.614828862,"data":"16      primary   gearbox    2  panns     0.755       0.828\n"}
+,{"stream_name":"stdout","time":924.614832904,"data":"17      primary   gearbox    2   clap     0.788       0.841\n"}
+,{"stream_name":"stdout","time":924.614836976,"data":"18      primary   bearing    0   stat     0.546       0.993\n"}
+,{"stream_name":"stdout","time":924.614841001,"data":"19      primary   bearing    0  panns     0.710       0.894\n"}
+,{"stream_name":"stdout","time":924.614845356,"data":"20      primary   bearing    0   clap     0.449       0.924\n"}
+,{"stream_name":"stdout","time":924.61484945,"data":"21      primary   bearing    1   stat     0.467       0.902\n"}
+,{"stream_name":"stdout","time":924.614853437,"data":"22      primary   bearing    1  panns     0.567       0.790\n"}
+,{"stream_name":"stdout","time":924.614857808,"data":"23      primary   bearing    1   clap     0.621       0.824\n"}
+,{"stream_name":"stdout","time":924.614861923,"data":"24      primary   bearing    2   stat     0.508       0.989\n"}
+,{"stream_name":"stdout","time":924.614866108,"data":"25      primary   bearing    2  panns     0.657       0.942\n"}
+,{"stream_name":"stdout","time":924.614869585,"data":"26      primary   bearing    2   clap     0.523       0.949\n"}
+,{"stream_name":"stdout","time":924.614873227,"data":"27      primary    slider    0   stat     0.704       0.760\n"}
+,{"stream_name":"stdout","time":924.614876992,"data":"28      primary    slider    0  panns     0.775       0.822\n"}
+,{"stream_name":"stdout","time":924.61488107,"data":"29      primary    slider    0   clap     0.850       0.880\n"}
+,{"stream_name":"stdout","time":924.614884974,"data":"30      primary    slider    1   stat     0.702       0.714\n"}
+,{"stream_name":"stdout","time":924.614888866,"data":"31      primary    slider    1  panns     0.724       0.708\n"}
+,{"stream_name":"stdout","time":924.614892574,"data":"32      primary    slider    1   clap     0.848       0.818\n"}
+,{"stream_name":"stdout","time":924.614896677,"data":"33      primary    slider    2   stat     0.639       0.724\n"}
+,{"stream_name":"stdout","time":924.614900669,"data":"34      primary    slider    2  panns     0.797       0.831\n"}
+,{"stream_name":"stdout","time":924.614905051,"data":"35      primary    slider    2   clap     0.809       0.827\n"}
+,{"stream_name":"stdout","time":924.614908775,"data":"36      primary     valve    0   stat     0.512       0.556\n"}
+,{"stream_name":"stdout","time":924.614913382,"data":"37      primary     valve    0  panns     0.530       0.575\n"}
+,{"stream_name":"stdout","time":924.614917741,"data":"38      primary     valve    0   clap     0.644       0.682\n"}
+,{"stream_name":"stdout","time":924.614921567,"data":"39      primary     valve    1   stat     0.517       0.498\n"}
+,{"stream_name":"stdout","time":924.614924964,"data":"40      primary     valve    1  panns     0.582       0.573\n"}
+,{"stream_name":"stdout","time":924.614928641,"data":"41      primary     valve    1   clap     0.573       0.587\n"}
+,{"stream_name":"stdout","time":924.614932099,"data":"42      primary     valve    2   stat     0.489       0.524\n"}
+,{"stream_name":"stdout","time":924.614936087,"data":"43      primary     valve    2  panns     0.734       0.699\n"}
+,{"stream_name":"stdout","time":924.614945213,"data":"44      primary     valve    2   clap     0.789       0.768\n"}
+,{"stream_name":"stdout","time":924.614949456,"data":"45  replication    ToyCar    0   stat     0.546       0.694\n"}
+,{"stream_name":"stdout","time":924.614953342,"data":"46  replication    ToyCar    0  panns     0.746       0.799\n"}
+,{"stream_name":"stdout","time":924.614957221,"data":"47  replication    ToyCar    0   clap     0.654       0.705\n"}
+,{"stream_name":"stdout","time":924.61496097,"data":"48  replication    ToyCar    1   stat     0.576       0.712\n"}
+,{"stream_name":"stdout","time":924.614964648,"data":"49  replication    ToyCar    1  panns     0.660       0.749\n"}
+,{"stream_name":"stdout","time":924.614968762,"data":"50  replication    ToyCar    1   clap     0.561       0.710\n"}
+,{"stream_name":"stdout","time":924.614976205,"data":"51  replication    ToyCar    2   stat     0.660       0.716\n"}
+,{"stream_name":"stdout","time":924.614980885,"data":"52  replication    ToyCar    2  panns     0.742       0.757\n"}
+,{"stream_name":"stdout","time":924.614984983,"data":"53  replication    ToyCar    2   clap     0.649       0.721\n"}
+,{"stream_name":"stdout","time":924.614988915,"data":"54  replication  ToyTrain    0   stat     0.558       0.597\n"}
+,{"stream_name":"stdout","time":924.614992581,"data":"55  replication  ToyTrain    0  panns     0.541       0.599\n"}
+,{"stream_name":"stdout","time":924.61499661,"data":"56  replication  ToyTrain    0   clap     0.563       0.558\n"}
+,{"stream_name":"stdout","time":924.615000386,"data":"57  replication  ToyTrain    1   stat     0.726       0.740\n"}
+,{"stream_name":"stdout","time":924.615004133,"data":"58  replication  ToyTrain    1  panns     0.620       0.629\n"}
+,{"stream_name":"stdout","time":924.615008161,"data":"59  replication  ToyTrain    1   clap     0.664       0.653\n"}
+,{"stream_name":"stdout","time":924.615011787,"data":"60  replication  ToyTrain    2   stat     0.793       0.789\n"}
+,{"stream_name":"stdout","time":924.61501581,"data":"61  replication  ToyTrain    2  panns     0.688       0.630\n"}
+,{"stream_name":"stdout","time":924.615020036,"data":"62  replication  ToyTrain    2   clap     0.620       0.579\n"}
+,{"stream_name":"stderr","time":928.327668283,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":928.32771184,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":928.534268547,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":928.534299001,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":929.513726796,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":929.620295672,"data":"[NbConvertApp] Writing 120553 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":933.180872969,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":934.134572309,"data":"[NbConvertApp] Writing 732507 bytes to __results__.html\n"}
+]

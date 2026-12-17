@@ -1,0 +1,16 @@
+{
+  "id": "jobinvarghese1/pm15-quick-check",
+  "title": "PM15 quick check",
+  "code_file": "pm15_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

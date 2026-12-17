@@ -1,0 +1,16 @@
+section,ae_source_auc,mobilenetv2_source_auc
+bearing_00,57.48,67.85
+bearing_01,71.03,59.67
+bearing_02,42.34,61.71
+fan_00,84.69,71.07
+fan_01,71.69,76.26
+fan_02,80.54,67.29
+gearbox_00,64.63,63.54
+gearbox_01,67.66,66.68
+gearbox_02,75.38,80.87
+slider_00,81.92,87.15
+slider_01,67.85,49.66
+slider_02,86.66,72.7
+valve_00,54.24,75.26
+valve_01,50.45,54.78
+valve_02,51.56,76.26

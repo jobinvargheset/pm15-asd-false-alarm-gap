@@ -1,0 +1,147 @@
+[{"stream_name":"stderr","time":10.986711211,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.986769592,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.986774938,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.986777972,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.895142949,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.895179059,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.895184566,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.895188873,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":37.854086921,"data":"{'numpy': '2.1.3', 'scipy': '1.16.3', 'pandas': '2.3.3', 'sklearn': '1.6.1', 'torch': '2.11.0+cpu', 'transformers': '5.20.2'} | CPUs 4\n"}
+,{"stream_name":"stdout","time":37.894777323,"data":"Writing /kaggle/working/pm15.py\n"}
+,{"stream_name":"stdout","time":39.219433718,"data":"selftest ok\n"}
+,{"stream_name":"stdout","time":39.422149845,"data":"selftest ok\n"}
+,{"stream_name":"stdout","time":64.834815046,"data":"16:33:55 [0.01h] files resumed from an attached earlier output: 253\n"}
+,{"stream_name":"stdout","time":64.835193355,"data":"16:33:55 [0.01h] fan: features already there\n"}
+,{"stream_name":"stdout","time":64.835259413,"data":"16:33:55 [0.01h] gearbox: features already there\n"}
+,{"stream_name":"stdout","time":64.835398852,"data":"16:33:55 [0.01h] bearing: features already there\n"}
+,{"stream_name":"stdout","time":64.835506807,"data":"16:33:55 [0.01h] slider: features already there\n"}
+,{"stream_name":"stdout","time":64.83558935,"data":"16:33:55 [0.01h] valve: features already there\n"}
+,{"stream_name":"stdout","time":64.835712571,"data":"16:33:55 [0.01h] ToyCar: features already there\n"}
+,{"stream_name":"stdout","time":64.83642165,"data":"16:33:55 [0.01h] ToyTrain: features already there\n"}
+,{"stream_name":"stdout","time":64.838415176,"data":"16:33:55 [0.01h] 231 jobs; types ready: ['fan', 'gearbox', 'bearing', 'slider', 'valve', 'ToyCar', 'ToyTrain']\n"}
+,{"stream_name":"stdout","time":65.038113994,"data":"16:33:55 [0.01h] files resumed from an attached earlier output: 253\n"}
+,{"stream_name":"stdout","time":65.038151053,"data":"16:33:55 [0.01h] fan: features already there\n"}
+,{"stream_name":"stdout","time":65.038157086,"data":"16:33:55 [0.01h] gearbox: features already there\n"}
+,{"stream_name":"stdout","time":65.038162075,"data":"16:33:55 [0.01h] bearing: features already there\n"}
+,{"stream_name":"stdout","time":65.038166881,"data":"16:33:55 [0.01h] slider: features already there\n"}
+,{"stream_name":"stdout","time":65.038171581,"data":"16:33:55 [0.01h] valve: features already there\n"}
+,{"stream_name":"stdout","time":65.03817652,"data":"16:33:55 [0.01h] ToyCar: features already there\n"}
+,{"stream_name":"stdout","time":65.038181093,"data":"16:33:55 [0.01h] ToyTrain: features already there\n"}
+,{"stream_name":"stdout","time":65.03818588,"data":"16:33:55 [0.01h] 231 jobs; types ready: ['fan', 'gearbox', 'bearing', 'slider', 'valve', 'ToyCar', 'ToyTrain']\n"}
+,{"stream_name":"stdout","time":65.486844352,"data":"fan 3600 clips | 6 section x condition groups: {'00|m-n_W': 514, '00|m-n_X': 476, '01|f-n_A': 508, '01|f-n_B': 482, '02|n-lv_L1': 515, '02|n-lv_L2': 475}\n"}
+,{"stream_name":"stdout","time":65.486911862,"data":"gearbox 3600 clips | 13 section x condition groups: {'00|volt_1.0': 198, '00|volt_1.5': 198, '00|volt_2.0': 198, '00|volt_2.5': 198, '00|volt_3.0': 198, '01|wt_0': 198}\n"}
+,{"stream_name":"stdout","time":65.486918667,"data":"bearing 3599 clips | 17 section x condition groups: {'00|vel_10': 198, '00|vel_14': 198, '00|vel_18': 198, '00|vel_22': 198, '00|vel_6': 198, '01|vel_12_loc_A': 124}\n"}
+,{"stream_name":"stdout","time":65.486923124,"data":"slider 3600 clips | 12 section x condition groups: {'00|vel_1100': 198, '00|vel_300': 198, '00|vel_500': 198, '00|vel_700': 198, '00|vel_900': 198, '01|ac_0.03': 198}\n"}
+,{"stream_name":"stdout","time":65.486927412,"data":"valve 3600 clips | 9 section x condition groups: {'00|pat_00': 495, '00|pat_01': 495, '01|pat_04_panel_bs-c': 248, '01|pat_04_panel_open': 247, '01|pat_05_panel_bs-c': 248, '01|pat_05_panel_open': 247}\n"}
+,{"stream_name":"stdout","time":65.486933888,"data":"ToyCar 3600 clips | 15 section x condition groups: {'00|car_A1_spd_28V_mic_1_noise_1': 124, '00|car_A1_spd_34V_mic_1_noise_1': 124, '00|car_A2_spd_28V_mic_1_noise_1': 124, '00|car_A2_spd_34V_mic_1_noise_1': 124, '00|car_E1_spd_28V_mic_1_noise_1': 122, '00|car_E2_spd_28V_mic_1_noise_1': 124}\n"}
+,{"stream_name":"stdout","time":65.486938575,"data":"ToyTrain 3600 clips | 15 section x condition groups: {'00|car_A1_spd_6_mic_1_noise_1': 124, '00|car_A1_spd_8_mic_1_noise_1': 124, '00|car_A2_spd_6_mic_1_noise_1': 124, '00|car_A2_spd_8_mic_1_noise_1': 124, '00|car_E1_spd_6_mic_1_noise_1': 124, '00|car_E2_spd_6_mic_1_noise_1': 124}\n"}
+,{"stream_name":"stdout","time":75.514927512,"data":"16:34 jobs 109/231\n"}
+,{"stream_name":"stdout","time":375.540337306,"data":"16:39 jobs 109/231\n"}
+,{"stream_name":"stdout","time":675.549712235,"data":"16:44 jobs 109/231\n"}
+,{"stream_name":"stdout","time":975.557329344,"data":"16:49 jobs 113/231\n"}
+,{"stream_name":"stdout","time":1275.573551716,"data":"16:54 jobs 113/231\n"}
+,{"stream_name":"stdout","time":1575.580374453,"data":"16:59 jobs 116/231\n"}
+,{"stream_name":"stdout","time":1875.593718813,"data":"17:04 jobs 117/231\n"}
+,{"stream_name":"stdout","time":2175.606379827,"data":"17:09 jobs 117/231\n"}
+,{"stream_name":"stdout","time":2475.627290731,"data":"17:14 jobs 121/231\n"}
+,{"stream_name":"stdout","time":2775.636829731,"data":"17:19 jobs 121/231\n"}
+,{"stream_name":"stdout","time":3075.686658769,"data":"17:24 jobs 125/231\n"}
+,{"stream_name":"stdout","time":3375.654676942,"data":"17:29 jobs 125/231\n"}
+,{"stream_name":"stdout","time":3675.662109441,"data":"17:34 jobs 125/231\n"}
+,{"stream_name":"stdout","time":3975.671626854,"data":"17:39 jobs 129/231\n"}
+,{"stream_name":"stdout","time":4275.713799329,"data":"17:44 jobs 129/231\n"}
+,{"stream_name":"stdout","time":4575.703337237,"data":"17:49 jobs 130/231\n"}
+,{"stream_name":"stdout","time":4875.712512053,"data":"17:54 jobs 133/231\n"}
+,{"stream_name":"stdout","time":5175.727199156,"data":"17:59 jobs 133/231\n"}
+,{"stream_name":"stdout","time":5475.74077513,"data":"18:04 jobs 137/231\n"}
+,{"stream_name":"stdout","time":5775.750671042,"data":"18:09 jobs 137/231\n"}
+,{"stream_name":"stdout","time":6075.762358641,"data":"18:14 jobs 139/231\n"}
+,{"stream_name":"stdout","time":6375.770780954,"data":"18:19 jobs 141/231\n"}
+,{"stream_name":"stdout","time":6675.786546927,"data":"18:24 jobs 141/231\n"}
+,{"stream_name":"stdout","time":6975.800677505,"data":"18:29 jobs 145/231\n"}
+,{"stream_name":"stdout","time":7275.805801449,"data":"18:34 jobs 145/231\n"}
+,{"stream_name":"stdout","time":7575.81549115,"data":"18:39 jobs 146/231\n"}
+,{"stream_name":"stdout","time":7875.82575642,"data":"18:44 jobs 149/231\n"}
+,{"stream_name":"stdout","time":8175.839557598,"data":"18:49 jobs 149/231\n"}
+,{"stream_name":"stdout","time":8475.851370296,"data":"18:54 jobs 153/231\n"}
+,{"stream_name":"stdout","time":8775.858604541,"data":"18:59 jobs 153/231\n"}
+,{"stream_name":"stdout","time":9075.869911575,"data":"19:04 jobs 153/231\n"}
+,{"stream_name":"stdout","time":9375.882616909,"data":"19:09 jobs 157/231\n"}
+,{"stream_name":"stdout","time":9675.896676731,"data":"19:14 jobs 157/231\n"}
+,{"stream_name":"stdout","time":9975.903885357,"data":"19:19 jobs 161/231\n"}
+,{"stream_name":"stdout","time":10275.933926779,"data":"19:24 jobs 161/231\n"}
+,{"stream_name":"stdout","time":10575.930220168,"data":"19:29 jobs 161/231\n"}
+,{"stream_name":"stdout","time":10875.980658621,"data":"19:34 jobs 165/231\n"}
+,{"stream_name":"stdout","time":11176.03021619,"data":"19:39 jobs 165/231\n"}
+,{"stream_name":"stdout","time":11476.013094307,"data":"19:44 jobs 169/231\n"}
+,{"stream_name":"stdout","time":11776.085110386,"data":"19:49 jobs 169/231\n"}
+,{"stream_name":"stdout","time":12076.106826846,"data":"19:54 jobs 169/231\n"}
+,{"stream_name":"stdout","time":12376.090312087,"data":"19:59 jobs 173/231\n"}
+,{"stream_name":"stdout","time":12676.161983463,"data":"20:04 jobs 173/231\n"}
+,{"stream_name":"stdout","time":12976.134675184,"data":"20:09 jobs 177/231\n"}
+,{"stream_name":"stdout","time":13276.244582732,"data":"20:14 jobs 177/231\n"}
+,{"stream_name":"stdout","time":13576.194649525,"data":"20:19 jobs 177/231\n"}
+,{"stream_name":"stdout","time":13876.20305622,"data":"20:24 jobs 181/231\n"}
+,{"stream_name":"stdout","time":14176.275985563,"data":"20:29 jobs 181/231\n"}
+,{"stream_name":"stdout","time":14476.253663964,"data":"20:34 jobs 185/231\n"}
+,{"stream_name":"stdout","time":14776.363258518,"data":"20:39 jobs 185/231\n"}
+,{"stream_name":"stdout","time":15076.316214963,"data":"20:44 jobs 185/231\n"}
+,{"stream_name":"stdout","time":15376.328239778,"data":"20:49 jobs 189/231\n"}
+,{"stream_name":"stdout","time":15676.405930633,"data":"20:54 jobs 189/231\n"}
+,{"stream_name":"stdout","time":15976.375710668,"data":"20:59 jobs 193/231\n"}
+,{"stream_name":"stdout","time":16276.490037025,"data":"21:04 jobs 193/231\n"}
+,{"stream_name":"stdout","time":16576.440332333,"data":"21:09 jobs 193/231\n"}
+,{"stream_name":"stdout","time":16876.520246113,"data":"21:14 jobs 197/231\n"}
+,{"stream_name":"stdout","time":17176.587883123,"data":"21:19 jobs 197/231\n"}
+,{"stream_name":"stdout","time":17476.53922293,"data":"21:24 jobs 201/231\n"}
+,{"stream_name":"stdout","time":17776.61933679,"data":"21:29 jobs 201/231\n"}
+,{"stream_name":"stdout","time":18076.682261787,"data":"21:34 jobs 202/231\n"}
+,{"stream_name":"stdout","time":18376.640852142,"data":"21:39 jobs 205/231\n"}
+,{"stream_name":"stdout","time":18676.719796289,"data":"21:44 jobs 205/231\n"}
+,{"stream_name":"stdout","time":18976.784260779,"data":"21:49 jobs 209/231\n"}
+,{"stream_name":"stdout","time":19276.745725445,"data":"21:54 jobs 209/231\n"}
+,{"stream_name":"stdout","time":19576.821119084,"data":"21:59 jobs 211/231\n"}
+,{"stream_name":"stdout","time":19876.790416598,"data":"22:04 jobs 213/231\n"}
+,{"stream_name":"stdout","time":20176.90119734,"data":"22:09 jobs 213/231\n"}
+,{"stream_name":"stdout","time":20476.856649982,"data":"22:14 jobs 217/231\n"}
+,{"stream_name":"stdout","time":20776.870404607,"data":"22:19 jobs 217/231\n"}
+,{"stream_name":"stdout","time":21076.976035858,"data":"22:24 jobs 219/231\n"}
+,{"stream_name":"stdout","time":21376.934210558,"data":"22:29 jobs 221/231\n"}
+,{"stream_name":"stdout","time":21676.958856038,"data":"22:34 jobs 221/231\n"}
+,{"stream_name":"stdout","time":21977.091385474,"data":"22:39 jobs 225/231\n"}
+,{"stream_name":"stdout","time":22277.037179689,"data":"22:44 jobs 225/231\n"}
+,{"stream_name":"stdout","time":22577.056494646,"data":"22:49 jobs 227/231\n"}
+,{"stream_name":"stdout","time":22877.873837461,"data":"22:54 jobs 229/231\n"}
+,{"stream_name":"stdout","time":23017.080073678,"data":"22:37:05 [6.07h] DONE ae__ToyTrain__01__s8 56 rows in 12.3 min\n"}
+,{"stream_name":"stdout","time":23017.080119276,"data":"22:37:15 [6.07h] DONE ae__ToyTrain__02__s8 56 rows in 12.3 min\n"}
+,{"stream_name":"stdout","time":23017.080126351,"data":"22:47:34 [6.24h] DONE ae__ToyCar__00__s9 56 rows in 12.2 min\n"}
+,{"stream_name":"stdout","time":23017.080133267,"data":"22:48:09 [6.25h] DONE ae__ToyCar__01__s9 56 rows in 12.2 min\n"}
+,{"stream_name":"stdout","time":23017.08013899,"data":"22:49:24 [6.27h] DONE ae__ToyCar__02__s9 56 rows in 12.3 min\n"}
+,{"stream_name":"stdout","time":23017.08014414,"data":"22:49:24 [6.27h] worker 3: nothing left to claim\n"}
+,{"stream_name":"stdout","time":23017.080148604,"data":"22:49:31 [6.27h] DONE ae__ToyTrain__00__s9 56 rows in 12.3 min\n"}
+,{"stream_name":"stdout","time":23017.080153952,"data":"22:49:31 [6.27h] worker 0: nothing left to claim\n"}
+,{"stream_name":"stdout","time":23017.080158849,"data":"22:55:56 [6.38h] DONE ae__ToyTrain__01__s9 56 rows in 8.4 min\n"}
+,{"stream_name":"stdout","time":23017.080165862,"data":"22:55:56 [6.38h] worker 2: nothing left to claim\n"}
+,{"stream_name":"stdout","time":23017.080171243,"data":"22:56:18 [6.39h] DONE ae__ToyTrain__02__s9 56 rows in 8.2 min\n"}
+,{"stream_name":"stdout","time":23017.080176215,"data":"22:56:18 [6.39h] worker 1: nothing left to claim\n"}
+,{"stream_name":"stdout","time":23017.080181165,"data":"\n"}
+,{"stream_name":"stdout","time":23017.080187971,"data":"worker exit codes: [0, 0, 0, 0]\n"}
+,{"stream_name":"stdout","time":23017.080193554,"data":"FAILED jobs: none\n"}
+,{"stream_name":"stdout","time":23017.080198134,"data":"finished 231 of 231 jobs\n"}
+,{"stream_name":"stdout","time":23050.120657284,"data":"22:57:01 [6.40h] analysis written to SUMMARY.md\n"}
+,{"stream_name":"stdout","time":23050.329564482,"data":"22:57:01 [6.40h] analysis written to SUMMARY.md\n"}
+,{"stream_name":"stdout","time":23054.736525379,"data":"STAGES: prepare ok | analysis ok\n"}
+,{"stream_name":"stdout","time":23054.786713169,"data":"Download results_pm15.zip from the Output tab and send it back.\n"}
+,{"stream_name":"stderr","time":23060.821917482,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":23060.821973852,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":23061.053099997,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":23061.053150638,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":23062.030044768,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":23062.164051282,"data":"[NbConvertApp] Writing 992409 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23065.55947548,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23066.606653764,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":23066.606691537,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":23066.607222533,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":23066.607520323,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":23066.607882326,"data":"[NbConvertApp] Writing 737594 bytes to __results__.html\n"}
+]

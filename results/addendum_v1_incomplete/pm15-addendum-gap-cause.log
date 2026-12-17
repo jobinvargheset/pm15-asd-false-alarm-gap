@@ -1,0 +1,81 @@
+[{"stream_name":"stderr","time":12.107962982,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.108019046,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.108026372,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.108036214,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.995126979,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.99515866,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.995163124,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.995166528,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.565716898,"data":"Writing /kaggle/working/code/pm15.py\n"}
+,{"stream_name":"stdout","time":14.583014398,"data":"Writing /kaggle/working/code/pm15b.py\n"}
+,{"stream_name":"stdout","time":15.391383069,"data":"['/kaggle/input/notebooks/jobinvarghese1/pm15-clips-to-reliable-alarm-s3/results/cache/fan_logmel.npy']\n"}
+,{"stream_name":"stdout","time":15.391416702,"data":"['curves_mean.csv', 'curves_split.csv', 'h1.csv', 'h2.csv', 'requirements.csv', 's1_share_of_sections.csv', 's2_iid_simulated_n_alarm.csv', 's2_iid_theory.csv', 's3_one_condition.csv', 's4_target_clips.csv', 'sensitivity.csv'] 4 CPUs\n"}
+,{"stream_name":"stdout","time":18.00488338,"data":"[[-1.     0.999  0.059  1.   ]\n"}
+,{"stream_name":"stdout","time":18.004920933,"data":" [ 0.999 -1.     0.039  0.999]\n"}
+,{"stream_name":"stdout","time":18.00492666,"data":" [ 0.059  0.039 -1.     0.059]\n"}
+,{"stream_name":"stdout","time":18.004931552,"data":" [ 1.     0.999  0.059 -1.   ]]\n"}
+,{"stream_name":"stdout","time":18.004936359,"data":"self-test ok\n"}
+,{"stream_name":"stdout","time":18.186223548,"data":"[[-1.     0.999  0.059  1.   ]\n"}
+,{"stream_name":"stdout","time":18.186258204,"data":" [ 0.999 -1.     0.039  0.999]\n"}
+,{"stream_name":"stdout","time":18.186264453,"data":" [ 0.059  0.039 -1.     0.059]\n"}
+,{"stream_name":"stdout","time":18.18626929,"data":" [ 1.     0.999  0.059 -1.   ]]\n"}
+,{"stream_name":"stdout","time":18.186274184,"data":"self-test ok\n"}
+,{"stream_name":"stdout","time":57.263706132,"data":"[  0.6 min] fan 00 done\n"}
+,{"stream_name":"stdout","time":93.455850428,"data":"[  1.2 min] fan 01 done\n"}
+,{"stream_name":"stdout","time":129.680648969,"data":"[  1.8 min] fan 02 done\n"}
+,{"stream_name":"stdout","time":167.104224237,"data":"[  2.5 min] gearbox 00 done\n"}
+,{"stream_name":"stdout","time":203.584106693,"data":"[  3.1 min] gearbox 01 done\n"}
+,{"stream_name":"stdout","time":240.174832015,"data":"[  3.7 min] gearbox 02 done\n"}
+,{"stream_name":"stdout","time":277.037681677,"data":"[  4.3 min] bearing 00 done\n"}
+,{"stream_name":"stdout","time":313.272716737,"data":"[  4.9 min] bearing 01 done\n"}
+,{"stream_name":"stdout","time":349.187980171,"data":"[  5.5 min] bearing 02 done\n"}
+,{"stream_name":"stdout","time":387.89807703,"data":"[  6.2 min] slider 00 done\n"}
+,{"stream_name":"stdout","time":424.225504651,"data":"[  6.8 min] slider 01 done\n"}
+,{"stream_name":"stdout","time":460.099856979,"data":"[  7.4 min] slider 02 done\n"}
+,{"stream_name":"stdout","time":496.982520694,"data":"[  8.0 min] valve 00 done\n"}
+,{"stream_name":"stdout","time":529.820523947,"data":"[  8.5 min] valve 01 done\n"}
+,{"stream_name":"stdout","time":562.629071376,"data":"[  9.1 min] valve 02 done\n"}
+,{"stream_name":"stdout","time":565.901356746,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":565.902367217,"data":"  File \"/kaggle/working/code/pm15b.py\", line 166, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":565.903486994,"data":"    selftest() if \"--selftest\" in sys.argv else main(*sys.argv[1:4])\n"}
+,{"stream_name":"stdout","time":565.904672254,"data":"                                                ~~~~^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":565.905922882,"data":"  File \"/kaggle/working/code/pm15b.py\", line 156, in main\n"}
+,{"stream_name":"stdout","time":565.906994939,"data":"    for k, v in section(cache, dom, sec, role, feats, Lm).items():\n"}
+,{"stream_name":"stdout","time":565.908422028,"data":"                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":565.909251408,"data":"  File \"/kaggle/working/code/pm15b.py\", line 81, in section\n"}
+,{"stream_name":"stdout","time":565.910327493,"data":"    pick = np.concatenate([rng.choice(ip[cp == a], k, replace=False) for a, k in mix.items()])\n"}
+,{"stream_name":"stdout","time":565.911068323,"data":"                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":565.911912463,"data":"  File \"numpy/random/_generator.pyx\", line 867, in numpy.random._generator.Generator.choice\n"}
+,{"stream_name":"stdout","time":565.912710955,"data":"ValueError: a cannot be empty unless no samples are taken\n"}
+,{"stream_name":"stderr","time":566.357994321,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":566.358682119,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":566.35869531,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":566.358704272,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":566.358711435,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":566.35871738,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":566.358722465,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":566.358727665,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":566.358733587,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":566.358739057,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":566.358754243,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":566.358760087,"data":"Exception encountered at \"In [5]\":\n"}
+,{"stream_name":"stderr","time":566.358766138,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":566.358770726,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":566.358774479,"data":"/tmp/ipykernel_16/1088997408.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":566.358787411,"data":"      2 for line in p.stdout:\n"}
+,{"stream_name":"stderr","time":566.358790692,"data":"      3     print(line, end=\"\", flush=True)\n"}
+,{"stream_name":"stderr","time":566.358793872,"data":"----\u003e 4 assert p.wait() == 0, \"run failed\"\n"}
+,{"stream_name":"stderr","time":566.358797166,"data":"      5 import pandas as pd\n"}
+,{"stream_name":"stderr","time":566.358800146,"data":"      6 for k in (\"check\", \"a1\", \"a1_spread\", \"a2\", \"a3\", \"a4\", \"a5\"):\n"}
+,{"stream_name":"stderr","time":566.358804004,"data":"\n"}
+,{"stream_name":"stderr","time":566.358806992,"data":"AssertionError: run failed\n"}
+,{"stream_name":"stderr","time":566.358810001,"data":"\n"}
+,{"stream_name":"stderr","time":569.364450761,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":569.364528953,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":569.608202548,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":569.608234183,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":570.600349885,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":570.703894994,"data":"[NbConvertApp] Writing 82027 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":573.922876711,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":574.881996982,"data":"[NbConvertApp] Writing 698509 bytes to __results__.html\n"}
+]
